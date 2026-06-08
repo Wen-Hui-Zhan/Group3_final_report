@@ -1,0 +1,2 @@
+﻿before_date,after_date,mask,mask_crs,cropland_pixels,valid_pixels,affected_pixels,affected_ratio_percent
+2025-06-28,2025-07-18,D:\ntu\114-2遙測與空間\final_project\train_model\finalproject\Chiayi_Cropland_Binary.tif,EPSG:32651,1376585,749939,160348,21.38147235975193
